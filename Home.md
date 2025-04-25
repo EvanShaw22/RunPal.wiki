@@ -18,5 +18,18 @@ When the user has submitted their run time and distance, the information alongsi
 
 ![image](https://github.com/user-attachments/assets/57118e68-973d-40c6-95f9-ed66bda1e7d4)
 
+### Benchmark Page
+Contained within the app is an additional information that lets the user know who their paces compare - it is accessible by clicking on the _Benchmark Information_ link on the toolbar
+
+![image](https://github.com/user-attachments/assets/d2acb96b-7a19-41d4-ab44-c6d9001d5e72)
+
+This will then route you to a simple page containing a table of distances and their corresponding paces and levels.
+
+![image](https://github.com/user-attachments/assets/bf598004-f7f1-4cba-ba4c-bf454fee6900)
+
+
+
+
+
 
 
